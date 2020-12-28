@@ -2,6 +2,8 @@
 
 ## 1. /users
 * `POST /users` --> creates user
+* `POST /users/login` --> logs the user in
+* `POST /users/signup` --> signs up the user
 * `GET  /users/id` --> for internal session info
 
 ## 2. /API
