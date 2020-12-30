@@ -13,10 +13,11 @@
 * `GET  /projects/id` --> view a specific project
 * `PUT  /projects/id` --> edit an existing project
 
-### /funding
-* `POST /projects/id/funding` --> initiates a pledge to a specific project
-* `PUT  /projects/id/funding` --> edits a user's existing pledge for a specific project
-* `GET  /users/id/funding` --> returns the funding history of a specific user
+### /pledges
+* `POST /projects/id/pledges` --> initiates a pledge to a specific project
+* `PUT  /projects/id/pledges` --> edits a user's existing pledge for a specific project
+* `GET  /projects/id/pledges` --> returns all pledges for a specific project
+* `GET  /users/id/pledges` --> returns the funding history of a specific user
 
 
 # Frontend Routes
